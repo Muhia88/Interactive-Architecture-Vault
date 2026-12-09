@@ -1,0 +1,6 @@
+{
+  "name": "Infinira — Interactive Architecture Vault (/blueprints)",
+  "description": "Explore Infinira's production-grade enterprise system blueprints with interactive SVG topologies, latency budgets, Chaos Mode failover simulations, and printable CTO architecture briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
